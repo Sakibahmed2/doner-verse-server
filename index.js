@@ -68,7 +68,7 @@ async function run() {
 
       res.header(
         "Access-Control-Allow-Origin",
-        "https://charity-compass.vercel.app"
+        "https://donor-verse.vercel.app"
       );
 
       res.status(201).json({
